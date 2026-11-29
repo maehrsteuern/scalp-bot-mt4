@@ -30,14 +30,14 @@
    }
   },
   "last_close": {
-   "BTC_USD": 59335.41,
-   "ETH_USD": 1647.41,
-   "SOL_USD": 70.67
+   "BTC_USD": 59044.16,
+   "ETH_USD": 1637.05,
+   "SOL_USD": 70.46
   },
   "last_t": {
-   "BTC_USD": 1795937400000,
-   "ETH_USD": 1795937400000,
-   "SOL_USD": 1795937400000
+   "BTC_USD": 1795951800000,
+   "ETH_USD": 1795951800000,
+   "SOL_USD": 1795951800000
   },
   "maker_fee": 0.0025,
   "orders": {
@@ -295,6 +295,21 @@
     "status": "ACTIVE",
     "type": "LIMIT",
     "updated_ts": 1795816800000
+   },
+   "P000018": {
+    "avg_price": null,
+    "client_oid": "ewSOL29932560E",
+    "created_ts": 1795951800000,
+    "fee": 0.0,
+    "filled_qty": 0.0,
+    "instrument": "SOL_USD",
+    "order_id": "P000018",
+    "price": 69.67,
+    "qty": 9.7,
+    "side": "BUY",
+    "status": "ACTIVE",
+    "type": "LIMIT",
+    "updated_ts": 1795951800000
    }
   },
   "placed_after": {
@@ -314,19 +329,21 @@
    "P000014": 1795793400000,
    "P000015": 1795797000000,
    "P000016": 1795816800000,
-   "P000017": 1795816800000
+   "P000017": 1795816800000,
+   "P000018": 1795951800000
   },
   "quote": "USD",
   "reserve": {
    "P000016": 0.0643,
-   "P000017": 0.0644
+   "P000017": 0.0644,
+   "P000018": 679.1779949999999
   },
   "reserved": {
    "ETH": 0.1287,
    "SOL": 0.0,
-   "USD": 0.0
+   "USD": 679.177995
   },
-  "seq": 17,
+  "seq": 18,
   "slippage": 0.0005,
   "starting_balance": 1000.0,
   "stop_px": {
@@ -343,9 +360,9 @@
  },
  "created_ts": 1794183162773,
  "cursor": {
-  "BTC_USD": 1795937400000,
-  "ETH_USD": 1795937400000,
-  "SOL_USD": 1795937400000
+  "BTC_USD": 1795951800000,
+  "ETH_USD": 1795951800000,
+  "SOL_USD": 1795951800000
  },
  "day": {
   "date": "2026-11-29",
@@ -4263,15 +4280,47 @@
   {
    "equity": 988.6856,
    "ts": 1795939200000
+  },
+  {
+   "equity": 985.9366,
+   "ts": 1795941000000
+  },
+  {
+   "equity": 985.768,
+   "ts": 1795942800000
+  },
+  {
+   "equity": 985.4462,
+   "ts": 1795944600000
+  },
+  {
+   "equity": 985.1824,
+   "ts": 1795946400000
+  },
+  {
+   "equity": 983.9778,
+   "ts": 1795948200000
+  },
+  {
+   "equity": 984.5093,
+   "ts": 1795950000000
+  },
+  {
+   "equity": 985.8143,
+   "ts": 1795951800000
+  },
+  {
+   "equity": 987.3523,
+   "ts": 1795953600000
   }
  ],
  "halt_new": false,
  "last_prices": {
-  "BTC_USD": 59335.41,
-  "ETH_USD": 1647.41,
-  "SOL_USD": 70.67
+  "BTC_USD": 59044.16,
+  "ETH_USD": 1637.05,
+  "SOL_USD": 70.46
  },
- "last_step_ts": 1795939200000,
+ "last_step_ts": 1795953600000,
  "log": [
   "2026-11-08 22:50 UTC BTC: Limit-Kauf 0.005 @ 73900, Stop 72400, Risiko 7.50 USD",
   "2026-11-08 22:50 UTC ETH: Limit-Kauf 0.075 @ 2090, Stop 1990, Risiko 7.50 USD",
@@ -4296,7 +4345,8 @@
   "2026-11-27 16:00 UTC SOL: Limit-Kauf 6.762 @ 70.88, Stop 69.7821, Risiko 7.42 USD",
   "2026-11-27 16:30 UTC SOL: Entry storniert (Kurs hat Ziel erreicht ohne Ausfuehrung)",
   "2026-11-27 17:00 UTC ETH: Limit-Kauf 0.1287 @ 1653.11, Stop 1595.44, Risiko 7.42 USD",
-  "2026-11-27 22:30 UTC ETH BUY 0.1287 @ 1653.11 (Einstieg)"
+  "2026-11-27 22:30 UTC ETH BUY 0.1287 @ 1653.11 (Einstieg)",
+  "2026-11-29 12:00 UTC SOL: Limit-Kauf 9.7 @ 69.67, Stop 68.9189, Risiko 7.29 USD"
  ],
  "mode": "paper",
  "pnl_events": [
@@ -4328,7 +4378,8 @@
   "ETH-1795620600000",
   "SOL-1795620600000",
   "SOL-1795795200000",
-  "ETH-1795795200000"
+  "ETH-1795795200000",
+  "SOL-1795953600000"
  ],
  "start_capital": 1000.0,
  "trades": {
@@ -4771,6 +4822,51 @@
    },
    "state": "CANCELED",
    "stop": 69.782126,
+   "stop_order": null,
+   "t1_done": false,
+   "t1_order": null,
+   "t2_order": null
+  },
+  "SOL-1795953600000": {
+   "coin": "SOL",
+   "cost": 0.0,
+   "created_ts": 1795953600000,
+   "entry_oid": "ewSOL29932560E",
+   "entry_order": "P000018",
+   "entry_price": null,
+   "entry_qty": 0.0,
+   "fees": 0.0,
+   "id": "SOL-1795953600000",
+   "instrument": "SOL_USD",
+   "oid_n": {
+    "E": 1
+   },
+   "placed_ts": 1795953600000,
+   "qty": 9.7,
+   "realized": 0.0,
+   "remaining": 0.0,
+   "risk_usd": 7.285388699999961,
+   "signal": {
+    "cancel_above": 70.64,
+    "coin": "SOL",
+    "created_ts": 1795953600000,
+    "entry": 69.66974,
+    "fib_hits": [
+     "rally 61.8% 70.00"
+    ],
+    "id": "SOL-1795953600000",
+    "instrument": "SOL_USD",
+    "reason_de": "4h: Rally 64.80 -> 78.42. 30m: scharfer Abverkauf bis 69.07 (Zone: rally 61.8%), Welle-1-Erholung bis 70.64. Einstieg bei 61,8 % der Welle 1.",
+    "score": 0.8,
+    "stop": 68.918929,
+    "t1": 70.64,
+    "t2": 71.16,
+    "valid_until_ts": 1796126400000,
+    "wave1_high": 70.64,
+    "wave_low": 69.07
+   },
+   "state": "ENTRY_PENDING",
+   "stop": 68.918929,
    "stop_order": null,
    "t1_done": false,
    "t1_order": null,
