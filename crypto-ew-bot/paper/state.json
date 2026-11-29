@@ -30,14 +30,14 @@
    }
   },
   "last_close": {
-   "BTC_USD": 59044.16,
-   "ETH_USD": 1637.05,
-   "SOL_USD": 70.46
+   "BTC_USD": 59927.42,
+   "ETH_USD": 1658.61,
+   "SOL_USD": 72.02
   },
   "last_t": {
-   "BTC_USD": 1795951800000,
-   "ETH_USD": 1795951800000,
-   "SOL_USD": 1795951800000
+   "BTC_USD": 1795966200000,
+   "ETH_USD": 1795966200000,
+   "SOL_USD": 1795966200000
   },
   "maker_fee": 0.0025,
   "orders": {
@@ -307,9 +307,9 @@
     "price": 69.67,
     "qty": 9.7,
     "side": "BUY",
-    "status": "ACTIVE",
+    "status": "CANCELED",
     "type": "LIMIT",
-    "updated_ts": 1795951800000
+    "updated_ts": 1795955400000
    }
   },
   "placed_after": {
@@ -335,13 +335,12 @@
   "quote": "USD",
   "reserve": {
    "P000016": 0.0643,
-   "P000017": 0.0644,
-   "P000018": 679.1779949999999
+   "P000017": 0.0644
   },
   "reserved": {
    "ETH": 0.1287,
    "SOL": 0.0,
-   "USD": 679.177995
+   "USD": 0.0
   },
   "seq": 18,
   "slippage": 0.0005,
@@ -360,9 +359,9 @@
  },
  "created_ts": 1794183162773,
  "cursor": {
-  "BTC_USD": 1795951800000,
-  "ETH_USD": 1795951800000,
-  "SOL_USD": 1795951800000
+  "BTC_USD": 1795966200000,
+  "ETH_USD": 1795966200000,
+  "SOL_USD": 1795966200000
  },
  "day": {
   "date": "2026-11-29",
@@ -4312,15 +4311,47 @@
   {
    "equity": 987.3523,
    "ts": 1795953600000
+  },
+  {
+   "equity": 986.3407,
+   "ts": 1795955400000
+  },
+  {
+   "equity": 986.8542,
+   "ts": 1795957200000
+  },
+  {
+   "equity": 989.5453,
+   "ts": 1795959000000
+  },
+  {
+   "equity": 989.4128,
+   "ts": 1795960800000
+  },
+  {
+   "equity": 989.0988,
+   "ts": 1795962600000
+  },
+  {
+   "equity": 989.8491,
+   "ts": 1795964400000
+  },
+  {
+   "equity": 990.1206,
+   "ts": 1795966200000
+  },
+  {
+   "equity": 990.1271,
+   "ts": 1795968000000
   }
  ],
  "halt_new": false,
  "last_prices": {
-  "BTC_USD": 59044.16,
-  "ETH_USD": 1637.05,
-  "SOL_USD": 70.46
+  "BTC_USD": 59927.42,
+  "ETH_USD": 1658.61,
+  "SOL_USD": 72.02
  },
- "last_step_ts": 1795953600000,
+ "last_step_ts": 1795968000000,
  "log": [
   "2026-11-08 22:50 UTC BTC: Limit-Kauf 0.005 @ 73900, Stop 72400, Risiko 7.50 USD",
   "2026-11-08 22:50 UTC ETH: Limit-Kauf 0.075 @ 2090, Stop 1990, Risiko 7.50 USD",
@@ -4346,7 +4377,8 @@
   "2026-11-27 16:30 UTC SOL: Entry storniert (Kurs hat Ziel erreicht ohne Ausfuehrung)",
   "2026-11-27 17:00 UTC ETH: Limit-Kauf 0.1287 @ 1653.11, Stop 1595.44, Risiko 7.42 USD",
   "2026-11-27 22:30 UTC ETH BUY 0.1287 @ 1653.11 (Einstieg)",
-  "2026-11-29 12:00 UTC SOL: Limit-Kauf 9.7 @ 69.67, Stop 68.9189, Risiko 7.29 USD"
+  "2026-11-29 12:00 UTC SOL: Limit-Kauf 9.7 @ 69.67, Stop 68.9189, Risiko 7.29 USD",
+  "2026-11-29 13:00 UTC SOL: Entry storniert (Kurs hat Ziel erreicht ohne Ausfuehrung)"
  ],
  "mode": "paper",
  "pnl_events": [
@@ -4828,6 +4860,8 @@
    "t2_order": null
   },
   "SOL-1795953600000": {
+   "close_reason": "Kurs hat Ziel erreicht ohne Ausfuehrung",
+   "closed_ts": 1795957200000,
    "coin": "SOL",
    "cost": 0.0,
    "created_ts": 1795953600000,
@@ -4865,7 +4899,7 @@
     "wave1_high": 70.64,
     "wave_low": 69.07
    },
-   "state": "ENTRY_PENDING",
+   "state": "CANCELED",
    "stop": 68.918929,
    "stop_order": null,
    "t1_done": false,
