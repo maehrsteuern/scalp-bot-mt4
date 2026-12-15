@@ -30,14 +30,14 @@
    }
   },
   "last_close": {
-   "BTC_USD": 44099.2,
-   "ETH_USD": 1364.14,
-   "SOL_USD": 55.08
+   "BTC_USD": 45312.14,
+   "ETH_USD": 1385.9,
+   "SOL_USD": 55.66
   },
   "last_t": {
-   "BTC_USD": 1797319800000,
-   "ETH_USD": 1797319800000,
-   "SOL_USD": 1797319800000
+   "BTC_USD": 1797334200000,
+   "ETH_USD": 1797334200000,
+   "SOL_USD": 1797334200000
   },
   "maker_fee": 0.0025,
   "orders": {
@@ -490,6 +490,36 @@
     "status": "ACTIVE",
     "type": "LIMIT",
     "updated_ts": 1797307200000
+   },
+   "P000031": {
+    "avg_price": null,
+    "client_oid": "ewBTC29955420E",
+    "created_ts": 1797323400000,
+    "fee": 0.0,
+    "filled_qty": 0.0,
+    "instrument": "BTC_USD",
+    "order_id": "P000031",
+    "price": 44080.92,
+    "qty": 0.00589,
+    "side": "BUY",
+    "status": "CANCELED",
+    "type": "LIMIT",
+    "updated_ts": 1797332400000
+   },
+   "P000032": {
+    "avg_price": null,
+    "client_oid": "ewETH29955510E",
+    "created_ts": 1797328800000,
+    "fee": 0.0,
+    "filled_qty": 0.0,
+    "instrument": "ETH_USD",
+    "order_id": "P000032",
+    "price": 1364.81,
+    "qty": 0.1,
+    "side": "BUY",
+    "status": "CANCELED",
+    "type": "LIMIT",
+    "updated_ts": 1797332400000
    }
   },
   "placed_after": {
@@ -522,7 +552,9 @@
    "P000027": 1797282000000,
    "P000028": 1797291000000,
    "P000029": 1797307200000,
-   "P000030": 1797307200000
+   "P000030": 1797307200000,
+   "P000031": 1797323400000,
+   "P000032": 1797328800000
   },
   "quote": "USD",
   "reserve": {
@@ -534,7 +566,7 @@
    "SOL": 8.718,
    "USD": 0.0
   },
-  "seq": 30,
+  "seq": 32,
   "slippage": 0.0005,
   "starting_balance": 1000.0,
   "stop_px": {
@@ -554,9 +586,9 @@
  },
  "created_ts": 1794183162773,
  "cursor": {
-  "BTC_USD": 1797319800000,
-  "ETH_USD": 1797319800000,
-  "SOL_USD": 1797319800000
+  "BTC_USD": 1797334200000,
+  "ETH_USD": 1797334200000,
+  "SOL_USD": 1797334200000
  },
  "day": {
   "date": "2026-12-15",
@@ -7546,15 +7578,47 @@
   {
    "equity": 969.8631,
    "ts": 1797321600000
+  },
+  {
+   "equity": 968.3809,
+   "ts": 1797323400000
+  },
+  {
+   "equity": 972.9147,
+   "ts": 1797325200000
+  },
+  {
+   "equity": 975.1817,
+   "ts": 1797327000000
+  },
+  {
+   "equity": 973.8738,
+   "ts": 1797328800000
+  },
+  {
+   "equity": 973.7866,
+   "ts": 1797330600000
+  },
+  {
+   "equity": 975.5304,
+   "ts": 1797332400000
+  },
+  {
+   "equity": 975.7048,
+   "ts": 1797334200000
+  },
+  {
+   "equity": 974.9201,
+   "ts": 1797336000000
   }
  ],
  "halt_new": false,
  "last_prices": {
-  "BTC_USD": 44099.2,
-  "ETH_USD": 1364.14,
-  "SOL_USD": 55.08
+  "BTC_USD": 45312.14,
+  "ETH_USD": 1385.9,
+  "SOL_USD": 55.66
  },
- "last_step_ts": 1797321600000,
+ "last_step_ts": 1797336000000,
  "log": [
   "2026-11-08 22:50 UTC BTC: Limit-Kauf 0.005 @ 73900, Stop 72400, Risiko 7.50 USD",
   "2026-11-08 22:50 UTC ETH: Limit-Kauf 0.075 @ 2090, Stop 1990, Risiko 7.50 USD",
@@ -7598,7 +7662,11 @@
   "2026-12-14 22:00 UTC SOL SELL 5.434 @ 56.15 (Stop)",
   "2026-12-14 22:00 UTC SOL geschlossen (Stop), Ergebnis -9.86 USD",
   "2026-12-15 00:00 UTC SOL: Limit-Kauf 8.719 @ 55.09, Stop 54.2546, Risiko 7.28 USD",
-  "2026-12-15 04:30 UTC SOL BUY 8.719 @ 55.09 (Einstieg)"
+  "2026-12-15 04:30 UTC SOL BUY 8.719 @ 55.09 (Einstieg)",
+  "2026-12-15 09:00 UTC BTC: Limit-Kauf 0.00589 @ 44080.9, Stop 42848.7, Risiko 7.26 USD",
+  "2026-12-15 10:30 UTC ETH: Limit-Kauf 0.1 @ 1364.81, Stop 1345.95, Risiko 1.89 USD",
+  "2026-12-15 11:30 UTC BTC: Entry storniert (Kurs hat Ziel erreicht ohne Ausfuehrung)",
+  "2026-12-15 11:30 UTC ETH: Entry storniert (Kurs hat Ziel erreicht ohne Ausfuehrung)"
  ],
  "mode": "paper",
  "pnl_events": [
@@ -7654,7 +7722,9 @@
   "SOL-1795953600000",
   "ETH-1796200200000",
   "SOL-1797132600000",
-  "SOL-1797292800000"
+  "SOL-1797292800000",
+  "BTC-1797325200000",
+  "ETH-1797330600000"
  ],
  "start_capital": 1000.0,
  "trades": {
@@ -7699,6 +7769,53 @@
    },
    "state": "CANCELED",
    "stop": 72400.0,
+   "stop_order": null,
+   "t1_done": false,
+   "t1_order": null,
+   "t2_order": null
+  },
+  "BTC-1797325200000": {
+   "close_reason": "Kurs hat Ziel erreicht ohne Ausfuehrung",
+   "closed_ts": 1797334200000,
+   "coin": "BTC",
+   "cost": 0.0,
+   "created_ts": 1797325200000,
+   "entry_oid": "ewBTC29955420E",
+   "entry_order": "P000031",
+   "entry_price": null,
+   "entry_qty": 0.0,
+   "fees": 0.0,
+   "id": "BTC-1797325200000",
+   "instrument": "BTC_USD",
+   "oid_n": {
+    "E": 1
+   },
+   "placed_ts": 1797325200000,
+   "qty": 0.00589,
+   "realized": 0.0,
+   "remaining": 0.0,
+   "risk_usd": 7.2575817833999805,
+   "signal": {
+    "cancel_above": 45436.335342,
+    "coin": "BTC",
+    "created_ts": 1797325200000,
+    "entry": 44080.92456,
+    "fib_hits": [
+     "rally 78.6% 42,981"
+    ],
+    "id": "BTC-1797325200000",
+    "instrument": "BTC_USD",
+    "reason_de": "4h: Rally 40,765 -> 51,118. 30m: scharfer Abverkauf bis 43,641 (Zone: rally 78.6%), Welle-1-Erholung bis 44,793. Einstieg bei 61,8 % der Welle 1.",
+    "score": 0.89,
+    "stop": 42848.73294,
+    "t1": 45436.335342,
+    "t2": 45944.99,
+    "valid_until_ts": 1797498000000,
+    "wave1_high": 44792.91,
+    "wave_low": 43640.83
+   },
+   "state": "CANCELED",
+   "stop": 42848.73294,
    "stop_order": null,
    "t1_done": false,
    "t1_order": null,
@@ -8033,6 +8150,53 @@
    "t1_qty": 0.1584,
    "t2_order": null,
    "t2_qty": 0.1584
+  },
+  "ETH-1797330600000": {
+   "close_reason": "Kurs hat Ziel erreicht ohne Ausfuehrung",
+   "closed_ts": 1797334200000,
+   "coin": "ETH",
+   "cost": 0.0,
+   "created_ts": 1797330600000,
+   "entry_oid": "ewETH29955510E",
+   "entry_order": "P000032",
+   "entry_price": null,
+   "entry_qty": 0.0,
+   "fees": 0.0,
+   "id": "ETH-1797330600000",
+   "instrument": "ETH_USD",
+   "oid_n": {
+    "E": 1
+   },
+   "placed_ts": 1797330600000,
+   "qty": 0.1,
+   "realized": 0.0,
+   "remaining": 0.0,
+   "risk_usd": 1.8859285999999884,
+   "signal": {
+    "cancel_above": 1388.2,
+    "coin": "ETH",
+    "created_ts": 1797330600000,
+    "entry": 1364.8087,
+    "fib_hits": [
+     "rally 61.8% 1,356"
+    ],
+    "id": "ETH-1797330600000",
+    "instrument": "ETH_USD",
+    "reason_de": "4h: Rally 1,242 -> 1,542. 30m: scharfer Abverkauf bis 1,350 (Zone: rally 61.8%), Welle-1-Erholung bis 1,388. Einstieg bei 61,8 % der Welle 1.",
+    "score": 0.88,
+    "stop": 1345.950714,
+    "t1": 1388.2,
+    "t2": 1426.05,
+    "valid_until_ts": 1797503400000,
+    "wave1_high": 1388.2,
+    "wave_low": 1350.35
+   },
+   "state": "CANCELED",
+   "stop": 1345.950714,
+   "stop_order": null,
+   "t1_done": false,
+   "t1_order": null,
+   "t2_order": null
   },
   "SOL-1794178200000": {
    "close_reason": "Stop",
