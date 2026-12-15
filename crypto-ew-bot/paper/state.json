@@ -30,14 +30,14 @@
    }
   },
   "last_close": {
-   "BTC_USD": 45157.45,
-   "ETH_USD": 1380.16,
-   "SOL_USD": 55.24
+   "BTC_USD": 44099.2,
+   "ETH_USD": 1364.14,
+   "SOL_USD": 55.08
   },
   "last_t": {
-   "BTC_USD": 1797305400000,
-   "ETH_USD": 1797305400000,
-   "SOL_USD": 1797305400000
+   "BTC_USD": 1797319800000,
+   "ETH_USD": 1797319800000,
+   "SOL_USD": 1797319800000
   },
   "maker_fee": 0.0025,
   "orders": {
@@ -447,19 +447,49 @@
     "updated_ts": 1797283800000
    },
    "P000028": {
-    "avg_price": null,
+    "avg_price": 55.09,
     "client_oid": "ewSOL29954880E",
     "created_ts": 1797291000000,
-    "fee": 0.0,
-    "filled_qty": 0.0,
+    "fee": 1.200824275,
+    "filled_qty": 8.719,
     "instrument": "SOL_USD",
     "order_id": "P000028",
     "price": 55.09,
     "qty": 8.719,
     "side": "BUY",
+    "status": "FILLED",
+    "type": "LIMIT",
+    "updated_ts": 1797307200000
+   },
+   "P000029": {
+    "avg_price": null,
+    "client_oid": "ewSOL29954880T1",
+    "created_ts": 1797307200000,
+    "fee": 0.0,
+    "filled_qty": 0.0,
+    "instrument": "SOL_USD",
+    "order_id": "P000029",
+    "price": 56.0,
+    "qty": 4.359,
+    "side": "SELL",
     "status": "ACTIVE",
     "type": "LIMIT",
-    "updated_ts": 1797291000000
+    "updated_ts": 1797307200000
+   },
+   "P000030": {
+    "avg_price": null,
+    "client_oid": "ewSOL29954880T2",
+    "created_ts": 1797307200000,
+    "fee": 0.0,
+    "filled_qty": 0.0,
+    "instrument": "SOL_USD",
+    "order_id": "P000030",
+    "price": 57.24,
+    "qty": 4.359,
+    "side": "SELL",
+    "status": "ACTIVE",
+    "type": "LIMIT",
+    "updated_ts": 1797307200000
    }
   },
   "placed_after": {
@@ -490,18 +520,21 @@
    "P000025": 1797174000000,
    "P000026": 1797174000000,
    "P000027": 1797282000000,
-   "P000028": 1797291000000
+   "P000028": 1797291000000,
+   "P000029": 1797307200000,
+   "P000030": 1797307200000
   },
   "quote": "USD",
   "reserve": {
-   "P000028": 482.7313585499999
+   "P000029": 4.359,
+   "P000030": 4.359
   },
   "reserved": {
    "ETH": 0.0,
-   "SOL": 0.0,
-   "USD": 482.73135855
+   "SOL": 8.718,
+   "USD": 0.0
   },
-  "seq": 28,
+  "seq": 30,
   "slippage": 0.0005,
   "starting_balance": 1000.0,
   "stop_px": {
@@ -514,16 +547,16 @@
   "taker_fee": 0.005,
   "total": {
    "ETH": 0.0,
-   "SOL": 0.0,
-   "USD": 971.151100805
+   "SOL": 8.719,
+   "USD": 489.62056653
   },
   "version": 1
  },
  "created_ts": 1794183162773,
  "cursor": {
-  "BTC_USD": 1797305400000,
-  "ETH_USD": 1797305400000,
-  "SOL_USD": 1797305400000
+  "BTC_USD": 1797319800000,
+  "ETH_USD": 1797319800000,
+  "SOL_USD": 1797319800000
  },
  "day": {
   "date": "2026-12-15",
@@ -7481,15 +7514,47 @@
   {
    "equity": 971.1511,
    "ts": 1797307200000
+  },
+  {
+   "equity": 969.2528,
+   "ts": 1797309000000
+  },
+  {
+   "equity": 973.0891,
+   "ts": 1797310800000
+  },
+  {
+   "equity": 970.4734,
+   "ts": 1797312600000
+  },
+  {
+   "equity": 969.4271,
+   "ts": 1797314400000
+  },
+  {
+   "equity": 968.9912,
+   "ts": 1797316200000
+  },
+  {
+   "equity": 967.3346,
+   "ts": 1797318000000
+  },
+  {
+   "equity": 970.8222,
+   "ts": 1797319800000
+  },
+  {
+   "equity": 969.8631,
+   "ts": 1797321600000
   }
  ],
  "halt_new": false,
  "last_prices": {
-  "BTC_USD": 45157.45,
-  "ETH_USD": 1380.16,
-  "SOL_USD": 55.24
+  "BTC_USD": 44099.2,
+  "ETH_USD": 1364.14,
+  "SOL_USD": 55.08
  },
- "last_step_ts": 1797307200000,
+ "last_step_ts": 1797321600000,
  "log": [
   "2026-11-08 22:50 UTC BTC: Limit-Kauf 0.005 @ 73900, Stop 72400, Risiko 7.50 USD",
   "2026-11-08 22:50 UTC ETH: Limit-Kauf 0.075 @ 2090, Stop 1990, Risiko 7.50 USD",
@@ -7532,7 +7597,8 @@
   "2026-12-14 21:30 UTC SOL: Stop ausgeloest - Markt-Verkauf 5.434",
   "2026-12-14 22:00 UTC SOL SELL 5.434 @ 56.15 (Stop)",
   "2026-12-14 22:00 UTC SOL geschlossen (Stop), Ergebnis -9.86 USD",
-  "2026-12-15 00:00 UTC SOL: Limit-Kauf 8.719 @ 55.09, Stop 54.2546, Risiko 7.28 USD"
+  "2026-12-15 00:00 UTC SOL: Limit-Kauf 8.719 @ 55.09, Stop 54.2546, Risiko 7.28 USD",
+  "2026-12-15 04:30 UTC SOL BUY 8.719 @ 55.09 (Einstieg)"
  ],
  "mode": "paper",
  "pnl_events": [
@@ -8270,22 +8336,37 @@
   },
   "SOL-1797292800000": {
    "coin": "SOL",
-   "cost": 0.0,
+   "cost": 481.530534275,
    "created_ts": 1797292800000,
+   "entry_fee": 1.200824275,
    "entry_oid": "ewSOL29954880E",
    "entry_order": "P000028",
-   "entry_price": null,
-   "entry_qty": 0.0,
-   "fees": 0.0,
+   "entry_price": 55.09,
+   "entry_qty": 8.719,
+   "fees": 1.200824275,
+   "fills": [
+    {
+     "fee": 1.200824275,
+     "note": "Einstieg",
+     "order_id": "P000028",
+     "price": 55.09,
+     "qty": 8.719,
+     "side": "BUY",
+     "ts": 1797309000000
+    }
+   ],
    "id": "SOL-1797292800000",
    "instrument": "SOL_USD",
    "oid_n": {
-    "E": 1
+    "E": 1,
+    "T1": 1,
+    "T2": 1
    },
+   "opened_ts": 1797309000000,
    "placed_ts": 1797292800000,
    "qty": 8.719,
    "realized": 0.0,
-   "remaining": 0.0,
+   "remaining": 8.719,
    "risk_usd": 7.283425369000025,
    "signal": {
     "cancel_above": 56.004813,
@@ -8306,12 +8387,14 @@
     "wave1_high": 55.91,
     "wave_low": 54.58
    },
-   "state": "ENTRY_PENDING",
+   "state": "OPEN",
    "stop": 54.254649,
    "stop_order": null,
    "t1_done": false,
-   "t1_order": null,
-   "t2_order": null
+   "t1_order": "P000029",
+   "t1_qty": 4.359,
+   "t2_order": "P000030",
+   "t2_qty": 4.359
   }
  },
  "version": 1
